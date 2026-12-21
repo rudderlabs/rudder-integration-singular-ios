@@ -1,3 +1,5 @@
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 1.3.1). New releases ship via Swift Package Manager only.
+
 Pod::Spec.new do |s|
     s.name             = 'Rudder-Singular'
     s.version          = '1.3.1'
